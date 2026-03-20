@@ -1,0 +1,23 @@
+{
+  "name": "email-sorter",
+  "version": "1.0.0",
+  "description": "CLI tool that sorts Gmail emails into folders using Claude AI classification",
+  "main": "dist/index.js",
+  "bin": {
+    "email-sorter": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "ts-node": "^10.9.0"
+  }
+}

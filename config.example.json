@@ -1,0 +1,9 @@
+{
+  "confidenceThreshold": 0.85,
+  "defaultLimit": 10,
+  "delayBetweenCallsMs": 500,
+  "useLocal": true,
+  "ollamaModel": "llama3.2",
+  "senderAllowlist": [],
+  "senderBlocklist": []
+}
